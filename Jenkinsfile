@@ -3,7 +3,7 @@ pipeline {
     
     environment {
         // Set your Docker Hub username here
-        DOCKER_USER = 'ashwin-somesh'
+        DOCKER_USER = 'ashwinsomesh'
         IMAGE_NAME  = 'python-status-app'
     }
     
